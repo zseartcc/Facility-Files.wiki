@@ -2,7 +2,7 @@
 - New NASR2SCT data made
 - ISR commands updated as needed
 - VideoMap updates in `EDIT vSTARS VideoMaps`
-- GepMap updates in `EDIT vERAM GeoMaps/SPLIT MAPS`
+- GeoMap updates in `EDIT vERAM GeoMaps/SPLIT MAPS`
 - sct2 diagram updates in `EDIT SCT`
 ### Then...
 - Crosscheck with others (as needed)
