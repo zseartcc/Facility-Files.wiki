@@ -10,7 +10,7 @@
 - Update AIRAC cycle in `EDIT SCT/01_COLORS/100_Header.txt`
 - ZSE_FE_ASSISTANT.bat
   - Run option B - "Take the NASR2SCT data and transfer to EDIT files"
-  - Run option C - Combine split GeoMaps and VideoMaps (*note: broken*)
+  - ~~Run option C - Combine split GeoMaps and VideoMaps~~ (*note: broken*)
 - Move the `ZSE GeoMaps.xml` file into `vERAM/GeoMaps`
 - ZSE_FE_ASSISTANT.bat
   - Run option D - Combine and transfer all EDIT SCT files to Pre-Release sct2
