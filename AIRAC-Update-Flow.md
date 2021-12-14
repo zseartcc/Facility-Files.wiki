@@ -14,6 +14,7 @@
 - Move the `ZSE GeoMaps.xml` file into `vERAM/GeoMaps`
 - ZSE_FE_ASSISTANT.bat
   - Run option D - Combine and transfer all EDIT SCT files to Pre-Release sct2
+  - Replace .IDCXA with Canadian Express
   - Run option E - Combine and transfew all EDIT ALIAS files to Pre-Release alias file
 - update_aliases.py(z)
   - Select pre-release vSTARS and vERAM facilities
