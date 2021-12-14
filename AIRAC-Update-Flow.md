@@ -12,9 +12,9 @@
   - Run option B - "Take the NASR2SCT data and transfer to EDIT files"
   - ~~Run option C - Combine split GeoMaps and VideoMaps~~ (*note: broken*)
 - Move the `ZSE GeoMaps.xml` file into `vERAM/GeoMaps`
+- Replace .IDCXA with Canadian Express
 - ZSE_FE_ASSISTANT.bat
   - Run option D - Combine and transfer all EDIT SCT files to Pre-Release sct2
-  - Replace .IDCXA with Canadian Express
   - Run option E - Combine and transfew all EDIT ALIAS files to Pre-Release alias file
 - update_aliases.py(z)
   - Select pre-release vSTARS and vERAM facilities
