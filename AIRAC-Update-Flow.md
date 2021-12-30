@@ -13,6 +13,10 @@
   - ~~Run option C - Combine split GeoMaps and VideoMaps~~ (*note: broken*)
 - Move the `ZSE GeoMaps.xml` file into `vERAM/GeoMaps`
 - Replace .IDCXA with Canadian Express
+  - ```
+    .idCXA .MSG FAA_ISR *** 3LD: CXA ___ TELEPHONY: CANADIAN EXPRESS
+    .idCANADIANEXPRESS .MSG FAA_ISR *** 3LD: CXA ___ TELEPHONY: CANADIAN EXPRESS
+    ```
 - ZSE_FE_ASSISTANT.bat
   - Run option D - Combine and transfer all EDIT SCT files to Pre-Release sct2
   - Run option E - Combine and transfew all EDIT ALIAS files to Pre-Release alias file
