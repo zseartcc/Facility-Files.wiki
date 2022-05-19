@@ -1,5 +1,5 @@
 ### If...
-- New NASR2SCT data made
+- New FE-BUDDY data made
 - ISR commands updated as needed
 - VideoMap updates in `EDIT vSTARS VideoMaps`
 - GeoMap updates in `EDIT vERAM GeoMaps/SPLIT MAPS`
