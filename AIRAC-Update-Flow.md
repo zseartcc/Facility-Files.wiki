@@ -20,9 +20,9 @@
 - ZSE_FE_ASSISTANT.bat
   - Run option D - Combine and transfer all EDIT SCT files to Pre-Release sct2
   - Run option E - Combine and transfew all EDIT ALIAS files to Pre-Release alias file
-- update_aliases.py(z)
-  - Select pre-release vSTARS and vERAM facilities
-  - Select pre-release ALIAS file
+- vSTARS_BUILDER.py
+  - Select all vSTARS facilities
+  - Update aliases
 - Run BUILD_vATIS.py
 - Export each vSTARS and vERAM facility if changes made
 - ZSE_FE_ASSISTANT.bat
