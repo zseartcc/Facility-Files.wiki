@@ -24,7 +24,6 @@
   - Select all vSTARS facilities
   - Update aliases
 - Run BUILD_vATIS.py
-- Export each vSTARS and vERAM facility if changes made
+- Export vERAM facility if changes made
 - ZSE_FE_ASSISTANT.bat
   - Run option F - TRANSFER PRE-RELEASE FILES TO ZSE PUBLIC FOLDER
-- Update changelog and command reference as needed
