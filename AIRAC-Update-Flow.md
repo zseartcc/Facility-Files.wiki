@@ -23,7 +23,7 @@
 - vSTARS_BUILDER.py
   - Select all vSTARS facilities
   - Update aliases
-- toolbox/update_aliases.pyz
+- ../toolbox/update_aliases.pyz
   - Update vERAM aliases
 - Run BUILD_vATIS.py
 - Export vERAM facility if changes made
