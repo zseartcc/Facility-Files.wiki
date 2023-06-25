@@ -6,5 +6,21 @@
 In the `Layers` tab uncheck `3D Buildings` and `Terrain`. These will distort the imagery. I recommend unchecking the other options as well to reduce clutter.
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/818529a0-0792-4925-8d3c-1f804bd05921" width="200em" />
 
-Open the `(template).kml` file in `Facility-Files/vNAS/Tower Cab Maps`. This file structure should appear in the `Places` tab.
+Open the `(template).kml` file in `Facility-Files/vNAS/Tower Cab Maps`. This file structure should appear in the `Places` tab:
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/ff6af2a2-a389-4833-a7e8-1dd125b521f1" width="200em" />
+
+Rename the `(IATA code)` folder accordingly (right-click folder -> `Properties`). In this example I'm working on the Tacoma Narrows airport, so I'll rename it `TIW`.
+
+
+## Runways
+Click the `runways` folder in `Places` to select it, then click the Add Polygon button above the main map. It's the second button from left. You can also use Ctrl+Shift+G.
+<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/0531a7b8-f6e6-4345-b6a1-4a518d030fa2" width="150em" />
+
+Click to place points around the runway surface. If runways intersect you can outline both with one polygon.
+<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/69d9d4c2-7f5c-4043-84de-4c5468e1587a" width="100em" />
+
+The name of the polygons doesn't matter for runways, so you can leave the name as is. To make it easier to work with I recommend adjusting the color/opacity in the `Style, Color` tab of the New Polygon window. These settings won't affect the final map in CRC, so you can style it however works best for you. Here's an example of settings I like:
+<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/edca7550-2813-4141-9464-abbacd9bf298" width="400em" />
+
+
+
