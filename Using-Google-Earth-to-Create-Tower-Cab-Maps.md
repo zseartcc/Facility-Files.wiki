@@ -11,6 +11,8 @@ Open the `(template).kml` file in `Facility-Files/vNAS/Tower Cab Maps`. This fil
 
 Rename the `(IATA code)` folder accordingly (right-click folder -> `Properties`). In this example I'm working on the Tacoma Narrows airport, so I'll rename it `TIW`.
 
+Use the search bar in the `Search` tab to go to your airport.
+
 
 ## Runways
 Click the `runways` folder in `Places` to select it, then click the Add Polygon button above the main map. It's the second button from left. You can also use Ctrl+Shift+G.
