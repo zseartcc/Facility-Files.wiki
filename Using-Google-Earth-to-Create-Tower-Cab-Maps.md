@@ -23,6 +23,8 @@ Click the `runways` folder in `Places` to select it, then click the Add Polygon 
 Click to place points around the runway surface. If runways intersect you can outline both with one polygon.
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/69d9d4c2-7f5c-4043-84de-4c5468e1587a" width="100em" />
 
+To pan the camera use WASD. Pressing R will realign your camera with true north and the zenith. Ctrl+Mouse will rotate the camera in place, Shift+Mouse will rotate the camera relative to a point on the ground.
+
 The name of the polygons doesn't matter for runways, so you can leave the name as is. To make it easier to work with I recommend adjusting the color/opacity in the `Style, Color` tab of the New Polygon window. These settings won't affect the final map in CRC, so you can style it however works best for you. Here's an example of settings I like:
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/edca7550-2813-4141-9464-abbacd9bf298" width="400em" />
 
