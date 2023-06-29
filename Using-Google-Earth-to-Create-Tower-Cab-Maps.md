@@ -7,7 +7,7 @@
 In the `Layers` tab uncheck `3D Buildings` and `Terrain`. These will distort the imagery. I recommend unchecking the other options as well to reduce clutter.
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/818529a0-0792-4925-8d3c-1f804bd05921" width="200em" />
 
-Open the `(template).kml` file in `Facility-Files/vNAS/Tower Cab Maps`. This file structure should appear in the `Places` tab:
+Open the `(template).kml` file in `/vNAS/Tower Cab Maps`. This file structure should appear in the `Places` tab:
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/ff6af2a2-a389-4833-a7e8-1dd125b521f1" width="200em" />
 
 Rename the `(IATA code)` folder accordingly (right-click folder -> `Properties`). For example, if I'm working on the Seattle-Tacoma airport, I'd rename it `SEA`.
@@ -41,6 +41,9 @@ When I outline the taxiway, the polygon ends up including this hole.
 To cut out the hole, add another polygon outlining the hole. Name the main taxiway polygon "outer" and the polygon representing the hole "inner". When `make_map.py` sees a polygon named "outer" followed by polygons named "inner", it will treat all "inner"s as holes in the "outer".
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/6ec29c47-a344-4f89-aea7-9f4c56d8103f" width="200em" />
 <img src="https://github.com/zseartcc/Facility-Files/assets/63885870/dd0a32ac-af2c-4d82-b675-8c4180da8ebf" width="75em" />
+
+### Structures
+Outline structures/buildings with polygons. In `/ZSE 6. Internal Facility Files/VRC Airport Diagrams`are the KML files used to create the old airport diagrams for VRC. Many of these have buildings drawn as polygons already, so you can copy the structures over from there, if able.
 
 ### Runway Markings
 Outline runway markings with polygons, cutting out holes as needed (same as with taxiways). Place these polygons in the `whitepaint` folder. I typically only outline the runway numbers, piano keys, and the bar at the runway threshold (if there is one). If there is a displaced threshold I also outline the chevrons at the "top" of the displaced threshold, along the runway threshold. More runway marking could be outlined, but sometimes it ends up looking cluttered. Additionally, the satellite imagery is high enough quality that if you wanted a more realistic/accurate airport diagram you could just use the satellite imagery by itself. Here's an example from KPDX:
