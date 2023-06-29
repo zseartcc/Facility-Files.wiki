@@ -15,7 +15,7 @@ Rename the `(IATA code)` folder accordingly (right-click folder -> `Properties`)
 Use the search bar in the `Search` tab to go to your airport.
 
 
-## Building Map
+## Building a Map
 ### Runways
 Click the `runways` folder in `Places` to select it, then click the Add Polygon button above the main map. It's the second button from left. You can also use Ctrl+Shift+G.
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/0531a7b8-f6e6-4345-b6a1-4a518d030fa2" width="150em" />
@@ -27,4 +27,23 @@ The name of the polygons doesn't matter for runways, so you can leave the name a
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/edca7550-2813-4141-9464-abbacd9bf298" width="400em" />
 
 
+## Additional Notes
+### Folder Names
+`make_map.py` recognizes the following folders names and will automatically give features in them a color and zIndex
+- whitepaint: #ffffff, 6
+- yellowpaint: #fff56e, 5
+- structure": #808080, 4
+- apron: #d1d1d1, 3
+- runway: #545454, 2
+- taxiway: #a6a6a6, 1
 
+Any folders with names other than these will be given a default color of #ffffff and a zIndex of 100.
+
+### Modifying Folder's Properties
+You can modify a folder's properties by including the properties as well-formed JSON in a folder's description in Google Earth.
+<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/9d66cb54-b8f1-49b7-a4da-f5a378cd664f" width="200em"/>
+
+The properties are added after a color and zIndex are automatically given, so including a "color" or "zIndex" in the description will overwrite these values.
+
+### Blank Names
+Try to avoid leaving folders and features with blank names. I'm pretty sure I've accounted for this in `make_map.py`, but I'm sure I missed some exception.
