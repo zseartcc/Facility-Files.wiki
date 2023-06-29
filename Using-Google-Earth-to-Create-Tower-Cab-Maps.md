@@ -15,6 +15,7 @@ Rename the `(IATA code)` folder accordingly (right-click folder -> `Properties`)
 Use the search bar in the `Search` tab to go to your airport.
 
 
+# Building Map
 ## Runways
 Click the `runways` folder in `Places` to select it, then click the Add Polygon button above the main map. It's the second button from left. You can also use Ctrl+Shift+G.
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/0531a7b8-f6e6-4345-b6a1-4a518d030fa2" width="150em" />
