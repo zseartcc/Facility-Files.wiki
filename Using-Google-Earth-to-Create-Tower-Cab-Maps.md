@@ -1,7 +1,7 @@
+## Before You Begin
 ### Requirements
 [Google Earth Pro](https://www.google.com/earth/about/versions/#earth-pro)  
 [Python 3](https://www.python.org/downloads/)
-
 
 ### Setup
 In the `Layers` tab uncheck `3D Buildings` and `Terrain`. These will distort the imagery. I recommend unchecking the other options as well to reduce clutter.
