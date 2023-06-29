@@ -26,6 +26,20 @@ Click to place points around the runway surface. If runways intersect you can ou
 The name of the polygons doesn't matter for runways, so you can leave the name as is. To make it easier to work with I recommend adjusting the color/opacity in the `Style, Color` tab of the New Polygon window. These settings won't affect the final map in CRC, so you can style it however works best for you. Here's an example of settings I like:
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/edca7550-2813-4141-9464-abbacd9bf298" width="400em" />
 
+### Taxiways
+The procedure for outlining taxiways is the same as for runways. While `make_map.py` recognizes an "apron" folder, I prefer to use "taxiway" for all non-runway airport surfaces. Features in a "taxiway" folder will automatically be given a lower zIndex than structures and runways, i.e. they're drawn under buildings and runways. Because of this make sure features in a "taxiway" folder overlap runways and structures slightly in order for there to be a clean transition between surfaces with no gaps.
+
+Here's an example of a "hole" in a taxiway at KGEG:
+<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/a98773b6-d3ae-405f-9546-8e6a5fa8ee32" width="200em" />
+
+When I outline the taxiway, the polygon ends up including this hole.
+<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/282f2e3b-3cec-4397-8f31-1277bbf26476" width="200em" />
+
+To cut out the hole, add another polygon outlining the hole. Name the main taxiway polygon "outer" and the polygon representing the hole "inner". When `make_map.py` sees a polygon named "outer" followed by polygons named "inner", it will treat all "inner"s as holes in the "outer".
+<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/6ec29c47-a344-4f89-aea7-9f4c56d8103f" width="200em" />
+<img src="https://github.com/zseartcc/Facility-Files/assets/63885870/dd0a32ac-af2c-4d82-b675-8c4180da8ebf" width="75em" />
+
+
 
 ## Additional Notes
 ### Folder Names
@@ -37,7 +51,7 @@ The name of the polygons doesn't matter for runways, so you can leave the name a
 - runway: #545454, 2
 - taxiway: #a6a6a6, 1
 
-Any folders with names other than these will be given a default color of #ffffff and a zIndex of 100.
+Any folders with names other than these will be given a default color of #ffffff and a zIndex of 100. Also, you can have multiple folders with the same name.
 
 ### Modifying Folder's Properties
 You can modify a folder's properties by including the properties as well-formed JSON in a folder's description in Google Earth.
