@@ -32,7 +32,7 @@ The name of the polygons doesn't matter for runways, so you can leave the name a
 ### Taxiways
 The procedure for outlining taxiways is the same as for runways. While `make_map.py` recognizes an "apron" folder, I prefer to use "taxiway" for all non-runway airport surfaces. Features in a "taxiway" folder will automatically be given a lower zIndex than structures and runways, i.e. they're drawn under buildings and runways. Because of this make sure features in a "taxiway" folder overlap runways and structures slightly in order for there to be a clean transition between surfaces with no gaps.
 
-Here's an example of a "hole" in a taxiway at KGEG:
+Sometimes an airport surface has "holes" in it. Here's an example at KGEG:
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/a98773b6-d3ae-405f-9546-8e6a5fa8ee32" width="200em" />
 
 When I outline the taxiway, the polygon ends up including this hole.
@@ -42,6 +42,9 @@ To cut out the hole, add another polygon outlining the hole. Name the main taxiw
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/6ec29c47-a344-4f89-aea7-9f4c56d8103f" width="200em" />
 <img src="https://github.com/zseartcc/Facility-Files/assets/63885870/dd0a32ac-af2c-4d82-b675-8c4180da8ebf" width="75em" />
 
+### Runway Markings
+Outline runway markings with polygons, cutting out holes as needed (same as with taxiways). Place these polygons in the `whitepaint` folder. I typically only outline the runway numbers, piano keys, and the bar at the runway threshold (if there is one). If there is a displaced threshold I also outline the chevrons at the "top" of the displaced threshold, along the runway threshold. More runway marking could be outlined, but sometimes it ends up looking cluttered. Additionally, the satellite imagery is high enough quality that if you wanted a more realistic/accurate airport diagram you could just use the satellite imagery by itself. Here's an example from KPDX:
+<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/af6a0a20-160f-43ee-b5ce-58ac1b89ff87" width="200em" />
 
 
 ## Additional Notes
