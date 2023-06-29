@@ -8,7 +8,7 @@ In the `Layers` tab uncheck `3D Buildings` and `Terrain`. These will distort the
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/818529a0-0792-4925-8d3c-1f804bd05921" width="200em" />
 
 Open the `(template).kml` file in `/vNAS/Tower Cab Maps`. This file structure should appear in the `Places` tab:
-<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/55c9c251-31a6-4108-b537-16dfe1873793" width="200em" />
+<br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/55c9c251-31a6-4108-b537-16dfe1873793" width="125em" />
 
 
 Rename the `(IATA code)` folder accordingly (right-click folder -> `Properties`). For example, if I'm working on the Seattle-Tacoma airport, I'd rename it `SEA`.
