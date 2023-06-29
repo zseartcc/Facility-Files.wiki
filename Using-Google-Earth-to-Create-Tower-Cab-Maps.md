@@ -15,7 +15,7 @@ Rename the `(IATA code)` folder accordingly (right-click folder -> `Properties`)
 Use the search bar in the `Search` tab to go to your airport.
 
 
-## Building a Map
+## Drawing a Map
 ### Handy Controls
 To pan the camera use WASD. Pressing R will realign your camera with true north and the zenith. Ctrl+Mouse will rotate the camera in place, Shift+Mouse will rotate the camera relative to a point on the ground.
 
@@ -52,6 +52,18 @@ Next to the Add Polygon button is the Add Path button. Use paths to trace hold s
 ### Runway Markings
 Outline runway markings with polygons, cutting out holes as needed (same as with taxiways). Place these polygons in the `whitepaint` folder. I typically only outline the runway numbers, piano keys, and the bar at the runway threshold (if there is one). If there is a displaced threshold I also outline the chevrons at the "top" of the displaced threshold, along the runway threshold. More runway marking could be outlined, but sometimes it ends up looking cluttered. Additionally, the satellite imagery is high enough quality that if you wanted a more realistic/accurate airport diagram you could just use the satellite imagery by itself. Here's an example from KPDX:
 <br/><img src="https://github.com/zseartcc/Facility-Files/assets/63885870/af6a0a20-160f-43ee-b5ce-58ac1b89ff87" width="200em" />
+
+## Generating the Map
+### Exporting
+Once you're done drawing the map, right-click the main folder (with the IATA code as its title) and press Save Place As. You can also left-click the folder to select it then press Ctrl+S. *Make sure to save as a KML file, not a KMZ.*
+
+### Generating
+In `/vNAS/Tower Cab Maps` run `make_map.py`. It will ask you to select the KML file you exported. Unless an error occurred, it should process the KML file and respond with "Complete!".
+
+### Adding to CRC
+If the airport doesn't yet have a tower cab map, add the generated GeoJSON file as a video map on the data admin page. Title it `[IATA code]__Tower Cab Map` (e.g. `PDX__Tower Cab Map`). Note there are two underscores. Also tag it with the IATA code and `(cab)`. In the facility select the tower cab map as the Video Map in Tower Cab Configuration.
+
+If the airport already has a tower cab map, just go to the existing video map and upload the new GeoJSON file.
 
 
 ## Additional Notes
