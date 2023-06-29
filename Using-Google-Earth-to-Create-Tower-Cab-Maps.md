@@ -1,5 +1,6 @@
 ## Requirements
-[Google Earth Pro](https://www.google.com/earth/about/versions/#earth-pro)
+[Google Earth Pro](https://www.google.com/earth/about/versions/#earth-pro)  
+[Python 3](https://www.python.org/downloads/)
 
 
 ## Setup
