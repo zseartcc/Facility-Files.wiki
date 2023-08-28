@@ -1,1 +1,1 @@
-Welcome to the Facility Files wiki!
+Welcome to the Facility Files wiki! Use the Table of Contents to the right to navigate.
