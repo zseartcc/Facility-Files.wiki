@@ -22,3 +22,6 @@
 - Export vERAM facility if changes made
 - ZSE_FE_ASSISTANT.bat
   - Run option F - TRANSFER PRE-RELEASE FILES TO ZSE PUBLIC FOLDER
+- vNAS Data Admin
+  - Upload ZSE ALIAS
+  - Upload other updated files
