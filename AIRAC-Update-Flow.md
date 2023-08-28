@@ -1,5 +1,5 @@
 ### If...
-- New FE-BUDDY data made
+- New [FE-BUDDY](https://github.com/Nikolai558/FE-BUDDY) data made
 - ISR commands updated as needed
 - VideoMap updates in `EDIT vSTARS`
 - GeoMap updates in `EDIT vERAM GeoMaps/SPLIT MAPS`
